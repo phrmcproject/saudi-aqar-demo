@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عقارات السعودية (نموذج تجريبي)</title>
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAEj0lEQVR4nO3dPZITMRRFYQ1FRAL7ImUdQzasgZB9kLIvImICT3ns6bat7tuS3tM9X8hfdUunnuRxwNPnl+cC7PVh9AMgNwKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAe+Pvz1+hHCI2A7jnVQ0N3ENBNl93Q0C0EtG5ZDA2teuK/OnjnYShffnzv8yQpMIGu1IwZRtElAnpTXwYNnRHQq61N0NAJAZWytwYaKgRUtA5oyPpT2FHb7/y5zDegw4eHZ0amR1iLo8fzOHMMqN1OGzZkF1DrPXZryCugPrtr1ZDLJbr/pprcqS0CGjgSps9o/iNs7IEy/XE2eUAR9i/CM7Qzc0Bxdi7Okxxu2oCi7Vm05znKhJfoyFs13516tgkUuZ4S/vF2mGoCJdqeaUbRPBMoUT0l29PeMUlAGfcj4zMvzRBQ3p3I++Rnue9AE2xASX4fSjyB5qinJH+RrAGlXvSlvK+T8gjLu9wPpTvO8k2giespCd8uWUDp1neHXO+Y5gjLtay6LGdZjgnkVk/J88oJAsqylIdL8eLRA0qxiO3Ef/3Qd6D4y9dN2CtR3AlEPZfCrkbECRR2sYYLOIfCTSDquSPg4sQKKOACRRNtiQIFFG1pwgq1UFHuQKEWJYsIV6IQE4h69omwboMnUIQlWPrz7dPqr3/9/a/zk9QYO4dGBhStnlvdLEUraWBDwwKKU099N0txShrV0Jg70Bz16H/9QKOWdEBA09Rz4D9yiCEL2/sIC1JPi133PM76BRQkndJyZhg21OkIi1OPiW4L3iOgUPU0vbLEuQ+VXsse5auMs6av3WeDmx5kEb6+uBTiq4w+uo2HUHOoNaOA0MLH0Q8Q1PIYspor9Vwm0KbtX73EbLrZ+NTGBLpyv5LT7/rEUcNlAqERi4AqZ0blIVX5x0wGlUVANTZdceJ8ZTEcAUFCQJAQECQEBAkBQUJArzZ96jb5iF7DIqBjf3Jz7E+VsrMICO3wXdiV03S5NTw4uZZcJpD+Xbr+ff6UmEDrGDaVXCYQGjEKqNux4nN+FauASpettaqnuAVUGm+wWz3FMCAcyzGgRnPCcPwUz4BKg832rKfYBlSMt/xYvgEdyLlF64CcN/4o1gEdwrxC94DMt1/nHpCI/giICCQEtB/lFQI6IYXdCGgnmjshoFcEsQ8B7UFtZwT0hix2IKDN6OwSAV0hjq0IaBsKe4eA3iORTQhoA9paIqAVhFKPgGpR1SoCWkculQioCj3dQkA3EU0NAnqMku4goHtI5yECeoCG7iMgSAgIEgKChIAgISBICAgSAoKEgCAhIEiePr88j34GJMYEgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEgICBICgoSAICEgSAgIEgKChIAgISBICAgSAoKEgCAhIEj+A56UbktIMBh2AAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEXUlEQVR4nO3dPXIUMRRFYZkicgL7cup1QAZrIGQfTr0vIscE7bLH47kz6h9JT++eL6Sw6dY7I/V4KLj79utHAS75MvoCEBdxQCIOSMQBiTggEQck4oBEHJCIAxJxQCIOSMQBiTggEQck4oBEHJCIAxJxQCIOSMQBiTggEQck4oBEHJCIAxJxQCIOSMQBiTggEQck4oBEHJCIAxJxQCIOSMTxwb8/f0dfQiDE8W4pgz7eEMer0yboY0EcpVyqgT5KKXfm/w7pzQi+//7Z50oCst45arYH5y3EN476qdv2YRrH2nl79uEYx7ZJG/ZhF8eeGbv1YfRu5ajR+rx/cYnj8Be9QyIWx0qL48DhiMkfR7sppu8jeRyt55e7j8xx9Jlc4j5yPpD2H1jK59OEO8eQl3LK/SNbHAOHlK+PVMdKkPGkOWLy7BxByiiRrmSnJHFEm0e069kmQxwxJxHzqlaZ+5kj/gCmfv6YeOeIX0aZ5CKVWeOYaNEnutQzUx4rky73dEfMfDvHpGWUCa98sjimW98zc13/NMfKXMt63Sznyxw7R6Yyyjy3M0EcsyzlKlPcVPQ4pljEbeLfWuhnjvjLd4iwjyBxdw6TMkrgOw0aR9j1aiTm/YY7VmIuUx/RzpdYO4dzGSXe7QeKI9rSDBFqEaLEEWpRxoqzFCHiiLMcQQRZkPEPpEEWIqaxj6gj4yCLGgP7GHasUEalgQs1ZucIVcbz4/3FX394eul8JVcM2T8GxBGkDNXEZ0Eq6d9H7zgilFGfxakIiXTuo2scw8vYlsWp4Yn07KNTHMOzKEeUsRjeR+mVSI93K5nKOPZbbdZnSZvHkayMRt9wgw4L2zaOlGU0/bartF7e8T8+XzS6z9YjbPT8EeQvdoT44K2RDi/uCPtHO5njwE5fR19AK6te059Ph/ovf368j/DmtoW0cVRSc11+PfepcZP1sXLzFZ91S6iUM46aV3zl4Gt+W9YNJmccOIRpHKvOC9vDxTQO1CAOSMQBiTggmcax6s1n1neqN5nGgRo54zjwJ1cH/jxtOjnjqHRz8LYHysL9g7dl/Hs+lU0sbRwPTy+rPnbf8wdt/trgrI8VXJc5jg6v6cTbRskdR2k8vNxllPRxlGYjTF9GcYijNBikQxnFJI5iM85jucRxIJ/OjOLwGepRjOI4hFVhXnFYjXY/rzh2cmvLLg63Ae9hF8dmhlU5xmE45m0c49jAsyfTODyHvZZpHKvYluQbh+3I6/nGUcm5Ies4nAdfwzqOm8zrcY/DfPzXucdxBd0QBxFIxHEZxRTiWJDCRcRxAa0siOMVQXxGHOeo5A1xvCOLM8TxAX2cIg5IxAGJOCARByTigEQckIgDEnFAIg5IUf67cgTEzgGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5IxAGJOCARByTigEQckIgDEnFAIg5I/wE3ymE/j0aVBgAAAABJRU5ErkJggg==">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="عقارات">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:#faf8f5;color:#222}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;background:#0f766e;color:#fff;position:sticky;top:0;z-index:1000}
+.top h1{margin:0;font-size:20px}.demo{font-size:12px;opacity:.9}
+main{max-width:1000px;margin:0 auto;padding:12px 16px 40px}
+.chips{display:flex;gap:8px;margin-bottom:10px}
+.chips button,.locate,.btn{min-height:44px;border-radius:999px;border:1px solid #cfc9bd;background:#fff;padding:0 18px;font:inherit;cursor:pointer}
+.chips button.on{background:#222;color:#fff;border-color:#222}
+.selects{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+select{min-height:44px;border:1px solid #cfc9bd;border-radius:10px;background:#fff;font:inherit;padding:0 8px}
+.locate{width:100%;margin-top:10px;background:#0f766e;color:#fff;border-color:#0f766e;font-weight:600}
+.msg{min-height:20px;margin:6px 0;font-size:13px;color:#8a4b00}
+#map{height:55vh;min-height:340px;border-radius:14px;border:1px solid #cfc9bd;direction:ltr}
+.legend{font-size:13px;color:#555}.d{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 12px}
+.d.sale,.pin.sale{background:#0f766e}.d.rent,.pin.rent{background:#b45309}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.card{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #e4dfd5;border-radius:14px;overflow:hidden}
+.card img{width:100%;height:140px;object-fit:cover;display:block}
+.card .b{padding:10px 12px;display:flex;flex-direction:column;gap:3px;font-size:13px;color:#555}
+.card strong{font-size:15px;color:#222}
+.price{font-weight:700;color:#222;font-size:16px}
+.tag{font-size:12px;font-weight:600}.tag.sale{color:#0f766e}.tag.rent{color:#b45309}
+.pin{color:#fff;border:2px solid #fff;border-radius:999px;padding:0 9px;height:28px;line-height:24px;font:600 12px system-ui;white-space:nowrap;box-shadow:0 1px 4px rgba(0,0,0,.4);text-align:center}
+.me{width:16px;height:16px;border-radius:50%;background:#2563eb;border:3px solid #fff;box-shadow:0 0 0 6px rgba(37,99,235,.25)}
+.leaflet-div-icon.pinw{background:none;border:0}
+.note{margin-top:24px;font-size:12px;color:#666}
+.gallery{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px}
+.gallery img{width:88%;max-width:560px;height:260px;object-fit:cover;border-radius:14px;scroll-snap-align:center;flex:none}
+.back{margin:8px 0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}
+.facts div{background:#fff;border:1px solid #e4dfd5;border-radius:12px;padding:10px;font-size:13px;color:#555}
+.facts b{display:block;font-size:16px;color:#222}
+#dmap{height:220px;border-radius:14px;direction:ltr;border:1px solid #cfc9bd}
+.contact{background:#222;color:#fff;border-color:#222;width:100%;margin:12px 0}
+.card{position:relative}.fav{position:absolute;top:8px;left:8px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font-size:20px;cursor:pointer;color:#c0262d}
+.btn.on{background:#222;color:#fff}.mo{font-size:13px;font-weight:600}.mo.y{color:#0f766e}.mo.n{color:#b91c1c}
+.ams{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.ams span{background:#eef6f5;color:#0f5e57;border-radius:999px;padding:4px 10px;font-size:12px}
+.acts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0}.acts .contact{margin:0;width:auto}.wa{background:#16a34a;color:#fff;border-color:#16a34a}
+.leaflet-div-icon.pinw,.pinw{width:0!important;height:0!important}
+.pin{direction:rtl;unicode-bidi:isolate;transform:translate(-50%,-100%);display:inline-block;width:max-content}
+.me{transform:translate(-50%,-50%)}
+
+.roles{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-bottom:1px solid #e4dfd5;position:sticky;top:48px;z-index:999}
+.roles a{text-align:center;padding:12px 4px;text-decoration:none;color:#555;font-size:14px;min-height:44px;border-bottom:3px solid transparent}
+.roles a.on{color:#0f766e;font-weight:700;border-bottom-color:#0f766e}
+.panel{background:#fff;border:1px solid #e4dfd5;border-radius:14px;padding:14px;margin:12px 0}
+.panel h3{margin:0 0 8px;font-size:16px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.stats div{background:#f4f1ea;border-radius:12px;padding:10px;font-size:12px;color:#555}.stats b{display:block;font-size:20px;color:#222}
+.row{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid #eee;flex-wrap:wrap}.row:first-of-type{border-top:0}
+.row .grow{flex:1;min-width:160px;font-size:13px;color:#555}.row .grow strong{display:block;font-size:14px;color:#222}
+.sm{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #cfc9bd;background:#fff;font:inherit;font-size:13px;cursor:pointer}
+.sm.pri{background:#0f766e;color:#fff;border-color:#0f766e}.sm.bad{color:#b91c1c}
+.st{font-size:12px;border-radius:999px;padding:2px 10px;background:#eee}.st.ok{background:#d9f2ee;color:#0f5e57}.st.wait{background:#fdecc8;color:#8a4b00}.st.no{background:#fde0e0;color:#b91c1c}
+.form{display:grid;gap:10px}.form label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:#555}
+.form input,.form select,.form textarea{min-height:44px;border:1px solid #cfc9bd;border-radius:10px;padding:8px;font:inherit;background:#fff}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.intro{font-size:13px;color:#555;line-height:1.7;margin:4px 0 8px}
+.demoin{background:#f1eee7!important;color:#777;cursor:not-allowed}
+
+.top{padding-top:calc(12px + env(safe-area-inset-top))}
+body{padding-bottom:env(safe-area-inset-bottom)}
+@media (display-mode:standalone){#install{display:none!important}}
+
+</style>
+</head>
+<body>
+<header class="top"><h1>عقارات السعودية</h1><span class="demo">نموذج تجريبي · بيانات وهمية</span></header>
+<nav class="roles" id="roles"><a href="#/" data-r="tenant">🔎 مستأجر</a><a href="#/landlord" data-r="landlord">🏠 مؤجر</a><a href="#/advertiser" data-r="advertiser">📢 معلن</a></nav>
+<main id="home">
+  <section class="filters">
+    <div class="chips" id="purposeChips">
+      <button data-v="all" class="on">الكل</button><button data-v="sale">بيع</button><button data-v="rent">إيجار</button>
+    </div>
+    <div class="selects">
+      <select id="city"><option value="all">كل المدن</option></select>
+      <select id="kind"><option value="all">كل الأنواع</option><option>شقة</option><option>فيلا</option><option>أرض</option><option>محل</option></select>
+      <select id="radius"><option value="0">أي مسافة</option><option value="5">ضمن 5 كم</option><option value="25">ضمن 25 كم</option><option value="100">ضمن 100 كم</option></select>
+    </div>
+    <div class="selects" style="margin-top:8px"><select id="sort"><option value="near">الأقرب أولًا</option><option value="new">الأحدث</option><option value="low">الأقل سعرًا</option><option value="high">الأعلى سعرًا</option></select><button id="favBtn" class="btn" type="button">♡ المفضلة فقط</button></div>
+    <button id="locate" class="locate" type="button">📍 أظهر الإعلانات القريبة مني</button>
+    <p id="msg" class="msg"></p>
+  </section>
+  <div id="map"></div>
+  <p class="legend"><i class="d sale"></i> بيع <i class="d rent"></i> إيجار (السعر سنوي)</p>
+  <h2 id="count"></h2>
+  <section id="list" class="list"></section>
+  <div id="install" class="panel" hidden><strong>ثبّت التطبيق على موبايلك</strong><p id="installTxt" class="intro"></p><button id="installBtn" class="sm pri" type="button" hidden>تثبيت التطبيق</button></div>
+  <footer class="note">نموذج تجريبي. نشر إعلانات العقار الحقيقية في السعودية يحتاج ترخيص إعلان من الهيئة العامة للعقار (REGA). خريطة © مساهمو OpenStreetMap.</footer>
+</main>
+<main id="detail" hidden></main>
+<main id="role" hidden></main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+window.LISTINGS=[
+ {
+  "id": 1,
+  "purpose": "rent",
+  "kind": "شقة",
+  "city": "الرياض",
+  "district": "حي الياسمين",
+  "price": 38000,
+  "area": 130,
+  "beds": 3,
+  "baths": 2,
+  "lat": 24.82,
+  "lon": 46.65,
+  "title": "شقة 3 غرف قريبة من طريق الملك فهد",
+  "phone": "05X XXX 0001"
+ },
+ {
+  "id": 2,
+  "purpose": "sale",
+  "kind": "فيلا",
+  "city": "الرياض",
+  "district": "حي النرجس",
+  "price": 1850000,
+  "area": 360,
+  "beds": 5,
+  "baths": 5,
+  "lat": 24.88,
+  "lon": 46.66,
+  "title": "فيلا دورين مع ملحق وحوش واسع",
+  "phone": "05X XXX 0002"
+ },
+ {
+  "id": 3,
+  "purpose": "sale",
+  "kind": "أرض",
+  "city": "الرياض",
+  "district": "حي الملقا",
+  "price": 1200000,
+  "area": 600,
+  "beds": 0,
+  "baths": 0,
+  "lat": 24.81,
+  "lon": 46.6,
+  "title": "أرض سكنية على شارعين",
+  "phone": "05X XXX 0003"
+ },
+ {
+  "id": 4,
+  "purpose": "rent",
+  "kind": "محل",
+  "city": "الرياض",
+  "district": "حي العليا",
+  "price": 90000,
+  "area": 70,
+  "beds": 0,
+  "baths": 1,
+  "lat": 24.69,
+  "lon": 46.69,
+  "title": "محل تجاري على شارع رئيسي",
+  "phone": "05X XXX 0004"
+ },
+ {
+  "id": 5,
+  "purpose": "rent",
+  "kind": "شقة",
+  "city": "جدة",
+  "district": "حي الشاطئ",
+  "price": 55000,
+  "area": 150,
+  "beds": 3,
+  "baths": 3,
+  "lat": 21.58,
+  "lon": 39.11,
+  "title": "شقة قريبة من الكورنيش",
+  "phone": "05X XXX 0005"
+ },
+ {
+  "id": 6,
+  "purpose": "sale",
+  "kind": "شقة",
+  "city": "جدة",
+  "district": "حي الروضة",
+  "price": 720000,
+  "area": 165,
+  "beds": 4,
+  "baths": 3,
+  "lat": 21.57,
+  "lon": 39.15,
+  "title": "شقة تمليك بإطلالة مفتوحة",
+  "phone": "05X XXX 0006"
+ },
+ {
+  "id": 7,
+  "purpose": "sale",
+  "kind": "فيلا",
+  "city": "جدة",
+  "district": "حي أبحر",
+  "price": 2600000,
+  "area": 420,
+  "beds": 6,
+  "baths": 6,
+  "lat": 21.73,
+  "lon": 39.09,
+  "title": "فيلا فاخرة قريبة من البحر",
+  "phone": "05X XXX 0007"
+ },
+ {
+  "id": 8,
+  "purpose": "rent",
+  "kind": "شقة",
+  "city": "الدمام",
+  "district": "حي الشاطئ",
+  "price": 30000,
+  "area": 120,
+  "beds": 3,
+  "baths": 2,
+  "lat": 26.45,
+  "lon": 50.1,
+  "title": "شقة عائلية جديدة",
+  "phone": "05X XXX 0008"
+ },
+ {
+  "id": 9,
+  "purpose": "sale",
+  "kind": "أرض",
+  "city": "الدمام",
+  "district": "حي الفيصلية",
+  "price": 450000,
+  "area": 400,
+  "beds": 0,
+  "baths": 0,
+  "lat": 26.4,
+  "lon": 50.05,
+  "title": "أرض تجارية سكنية",
+  "phone": "05X XXX 0009"
+ },
+ {
+  "id": 10,
+  "purpose": "rent",
+  "kind": "شقة",
+  "city": "الخبر",
+  "district": "حي العقربية",
+  "price": 42000,
+  "area": 140,
+  "beds": 3,
+  "baths": 3,
+  "lat": 26.3,
+  "lon": 50.2,
+  "title": "شقة قريبة من الكورنيش",
+  "phone": "05X XXX 0010"
+ },
+ {
+  "id": 11,
+  "purpose": "rent",
+  "kind": "شقة",
+  "city": "مكة المكرمة",
+  "district": "حي العزيزية",
+  "price": 36000,
+  "area": 110,
+  "beds": 2,
+  "baths": 2,
+  "lat": 21.4,
+  "lon": 39.86,
+  "title": "شقة قريبة من المسجد الحرام بالنقل",
+  "phone": "05X XXX 0011"
+ },
+ {
+  "id": 12,
+  "purpose": "sale",
+  "kind": "شقة",
+  "city": "المدينة المنورة",
+  "district": "حي العوالي",
+  "price": 540000,
+  "area": 125,
+  "beds": 3,
+  "baths": 2,
+  "lat": 24.45,
+  "lon": 39.62,
+  "title": "شقة تمليك بدور أول",
+  "phone": "05X XXX 0012"
+ },
+ {
+  "id": 13,
+  "purpose": "sale",
+  "kind": "فيلا",
+  "city": "بريدة",
+  "district": "حي الإسكان",
+  "price": 1300000,
+  "area": 330,
+  "beds": 5,
+  "baths": 4,
+  "lat": 26.35,
+  "lon": 43.97,
+  "title": "فيلا مودرن بتشطيب ممتاز",
+  "phone": "05X XXX 0013"
+ },
+ {
+  "id": 14,
+  "purpose": "rent",
+  "kind": "شقة",
+  "city": "بريدة",
+  "district": "حي الخليج",
+  "price": 22000,
+  "area": 115,
+  "beds": 3,
+  "baths": 2,
+  "lat": 26.33,
+  "lon": 43.99,
+  "title": "شقة عزاب أو عائلة",
+  "phone": "05X XXX 0014"
+ },
+ {
+  "id": 15,
+  "purpose": "rent",
+  "kind": "شقة",
+  "city": "أبها",
+  "district": "حي المنهل",
+  "price": 28000,
+  "area": 105,
+  "beds": 2,
+  "baths": 2,
+  "lat": 18.23,
+  "lon": 42.51,
+  "title": "شقة بإطلالة جبلية",
+  "phone": "05X XXX 0015"
+ },
+ {
+  "id": 16,
+  "purpose": "sale",
+  "kind": "أرض",
+  "city": "تبوك",
+  "district": "حي الروضة",
+  "price": 380000,
+  "area": 450,
+  "beds": 0,
+  "baths": 0,
+  "lat": 28.39,
+  "lon": 36.57,
+  "title": "أرض سكنية زاوية",
+  "phone": "05X XXX 0016"
+ }
+];
+</script>
+<script>
+(function(){
+var L_=window.LISTINGS, nf=new Intl.NumberFormat('en-US');
+var AM=['مصعد','موقف سيارات','تكييف مركزي','حارس أمن','مطبخ راكب','حديقة','مسبح','غرفة خادمة'];
+L_.forEach(function(l){var i=l.id;l.monthly=l.purpose==='rent'?(i%3!==0):null;l.furnished=(l.kind==='شقة'||l.kind==='فيلا')?(i%4===0):null;l.floor=l.kind==='شقة'?(i%5)+1:null;l.age=(l.kind==='أرض')?null:(i%4===0?0:(i%7)+1);l.ams=l.kind==='أرض'?['موقع زاوية','شارع 20 م']:[0,1,2,3,4].map(function(k){return AM[(i+k*3)%AM.length]}).filter(function(v,k,a){return a.indexOf(v)===k}).slice(0,4);l.date=i});
+var favs=[];try{favs=JSON.parse(localStorage.getItem('favs')||'[]')}catch(e){}
+function saveFavs(){try{localStorage.setItem('favs',JSON.stringify(favs))}catch(e){}}
+function isFav(id){return favs.indexOf(id)>=0}
+function toggleFav(id){var k=favs.indexOf(id);if(k>=0)favs.splice(k,1);else favs.push(id);saveFavs()}
+var state={sort:'near',fav:false,purpose:'all',city:'all',kind:'all',radius:0,me:null};
+var COL={sale:['#0f766e','#134e4a'],rent:['#b45309','#78350f']};
+function priceFull(l){return nf.format(l.price)+' ر.س'+(l.purpose==='rent'?' / سنة':'')}
+function priceShort(l){var p=l.price,s;if(p>=1e6){s=(p/1e6).toFixed(2).replace(/\.?0+$/,'')+' م'}else{s=Math.round(p/1000)+' ألف'}return s+(l.purpose==='rent'?' / سنة':'')}
+function km(a,b,c,d){var R=6371,r=Math.PI/180,x=(c-a)*r,y=(d-b)*r,h=Math.sin(x/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+function dist(l){return state.me?km(state.me.lat,state.me.lon,l.lat,l.lon):null}
+function svg(l,i){var c=COL[l.purpose],ic=['M10 40h60v30H10zM5 40l35-25 35 25','M15 70V35h50v35M25 70V50h12v20','M10 60q15-25 30-10t30-10M10 70h60'][i%3];
+ var s='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 50" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+c[0]+'"/><stop offset="1" stop-color="'+c[1]+'"/></linearGradient></defs><rect width="80" height="50" fill="url(#g)"/><g transform="translate(0 -22) scale(1)" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"><path d="'+ic+'"/></g><text x="40" y="46" text-anchor="middle" font-size="5" fill="#fff" fill-opacity=".8" font-family="sans-serif">'+(l.kind)+' · صورة '+(i+1)+' (تجريبية)</text></svg>';
+ return 'data:image/svg+xml;utf8,'+encodeURIComponent(s)}
+var map=L.map('map',{zoomControl:true}).setView([24.2,45.0],5);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
+var layer=L.layerGroup().addTo(map),meMarker=null;
+function filtered(){return L_.filter(function(l){
+ if(state.purpose!=='all'&&l.purpose!==state.purpose)return false;
+ if(state.city!=='all'&&l.city!==state.city)return false;
+ if(state.kind!=='all'&&l.kind!==state.kind)return false;
+ if(state.fav&&!isFav(l.id))return false;if(state.radius&&state.me&&dist(l)>state.radius)return false;return true}).sort(function(a,b){if(state.sort==='low')return a.price-b.price;if(state.sort==='high')return b.price-a.price;if(state.sort==='new')return b.date-a.date;return state.me?dist(a)-dist(b):a.id-b.id})}
+function render(fit){var items=filtered();layer.clearLayers();
+ items.forEach(function(l){var m=L.marker([l.lat,l.lon],{icon:L.divIcon({className:'pinw',html:'<div class="pin '+l.purpose+'">'+priceShort(l)+'</div>',iconSize:[null,null],iconAnchor:[40,28]})});
+  m.on('click',function(){location.hash='#/ad/'+l.id});layer.addLayer(m)});
+ document.getElementById('count').textContent=items.length+' إعلان'+(state.me?' (الأقرب أولًا)':'');
+ var lst=document.getElementById('list');lst.innerHTML=items.map(function(l){var d=dist(l);
+  return '<a class="card" href="#/ad/'+l.id+'"><img alt="" src="'+svg(l,0)+'"><div class="b"><span class="tag '+l.purpose+'">'+(l.purpose==='rent'?'للإيجار':'للبيع')+' · '+l.kind+'</span><strong>'+l.title+'</strong><span>'+l.city+' · '+l.district+(d!=null?' · '+d.toFixed(d<10?1:0)+' كم منك':'')+'</span><span>'+l.area+' م²'+(l.beds?' · '+l.beds+' غرف':'')+'</span><span class="price">'+priceFull(l)+'</span></div></a>'}).join('')||'<p>لا توجد إعلانات بهذه الفلاتر.</p>';
+ if(fit&&items.length){var b=L.latLngBounds(items.map(function(l){return[l.lat,l.lon]}));if(state.me)b.extend([state.me.lat,state.me.lon]);map.fitBounds(b,{padding:[40,40],maxZoom:13})}}
+document.getElementById('list').onclick=function(e){var b=e.target.closest&&e.target.closest('.fav');if(b){e.preventDefault();toggleFav(+b.dataset.id);b.textContent=isFav(+b.dataset.id)?'♥':'♡';if(state.fav)render(false)}};
+document.getElementById('sort').onchange=function(e){state.sort=e.target.value;render(false)};
+document.getElementById('favBtn').onclick=function(){state.fav=!state.fav;this.classList.toggle('on',state.fav);render(true)};
+var cs=[];L_.forEach(function(l){if(cs.indexOf(l.city)<0)cs.push(l.city)});
+document.getElementById('city').innerHTML+=cs.map(function(c){return'<option>'+c+'</option>'}).join('');
+document.getElementById('city').onchange=function(e){state.city=e.target.value;render(true)};
+document.getElementById('kind').onchange=function(e){state.kind=e.target.value;render(true)};
+document.getElementById('radius').onchange=function(e){state.radius=+e.target.value;if(state.radius&&!state.me)msg('اضغط "أظهر الإعلانات القريبة مني" أولًا لتحديد موقعك.');render(true)};
+document.getElementById('purposeChips').onclick=function(e){var v=e.target.dataset.v;if(!v)return;state.purpose=v;[].forEach.call(this.children,function(b){b.classList.toggle('on',b.dataset.v===v)});render(true)};
+function msg(t){document.getElementById('msg').textContent=t||''}
+document.getElementById('locate').onclick=function(){
+ if(!navigator.geolocation){msg('المتصفح لا يدعم تحديد الموقع.');return}
+ msg('جاري تحديد موقعك...');
+ navigator.geolocation.getCurrentPosition(function(p){state.me={lat:p.coords.latitude,lon:p.coords.longitude};
+  if(meMarker)map.removeLayer(meMarker);meMarker=L.marker([state.me.lat,state.me.lon],{icon:L.divIcon({className:'pinw',html:'<div class="me"></div>',iconSize:[16,16]}),zIndexOffset:1000}).addTo(map);
+  if(!state.radius){state.radius=100;document.getElementById('radius').value='100'}
+  var n=filtered().length;if(!n){state.radius=0;document.getElementById('radius').value='0';msg('تم تحديد موقعك. لا توجد إعلانات قريبة منك في النموذج التجريبي، فعرضنا الكل مرتبًا بالأقرب.')}else msg('تم تحديد موقعك. الإعلانات مرتبة من الأقرب.');
+  render(true)},function(err){msg(err.code===1?'لم يتم السماح بالوصول للموقع. فعّل إذن الموقع للمتصفح وحاول مرة أخرى.':'تعذر تحديد موقعك الآن.')},{enableHighAccuracy:true,timeout:15000})};
+var dmap=null;
+function route(){var m=location.hash.match(/^#\/ad\/(\d+)/),home=document.getElementById('home'),det=document.getElementById('detail');
+ if(!m){det.hidden=true;home.hidden=false;setTimeout(function(){map.invalidateSize()},50);window.scrollTo(0,home._y||0);return}
+ var l=L_.filter(function(x){return x.id==m[1]})[0];if(!l){location.hash='#/';return}
+ home._y=window.scrollY;home.hidden=true;det.hidden=false;window.scrollTo(0,0);var d=dist(l);
+ det.innerHTML='<a class="back btn" href="#/" style="display:inline-block;line-height:42px;text-decoration:none;color:#222">→ رجوع للخريطة</a>'
+ +'<div class="gallery">'+[0,1,2].map(function(i){return'<img alt="صورة تجريبية '+(i+1)+'" src="'+svg(l,i)+'">'}).join('')+'</div>'
+ +'<p class="tag '+l.purpose+'" style="margin-bottom:0">'+(l.purpose==='rent'?'للإيجار':'للبيع')+' · '+l.kind+'</p><h2 style="margin:4px 0">'+l.title+'</h2>'
+ +'<p style="margin:0;color:#555">'+l.city+'، '+l.district+(d!=null?' · '+d.toFixed(d<10?1:0)+' كم منك':'')+'</p>'
+ +'<p class="price" style="font-size:26px;margin:10px 0 2px">'+priceFull(l)+'</p>'
+ +(l.monthly!==null?'<p class="mo '+(l.monthly?'y':'n')+'" style="font-size:15px;margin:0 0 8px">الدفع الشهري: '+(l.monthly?'مقبول ✓':'غير مقبول ✗')+' · الإيجار المعلن سنوي</p>':'')
+ +'<div class="facts"><div><b>'+l.area+' م²</b>المساحة</div>'+(l.beds?'<div><b>'+l.beds+'</b>غرف</div><div><b>'+l.baths+'</b>حمامات</div>':'')+'<div><b>'+l.kind+'</b>النوع</div>'+(l.furnished!==null?'<div><b>'+(l.furnished?'مفروش':'غير مفروش')+'</b>الفرش</div>':'')+(l.floor?'<div><b>'+l.floor+'</b>الدور</div>':'')+(l.age!==null?'<div><b>'+(l.age?l.age+' سنوات':'جديد')+'</b>عمر العقار</div>':'')+'</div><div class="ams">'+l.ams.map(function(a){return'<span>'+a+'</span>'}).join('')+'</div>'
+ +'<p style="color:#444;line-height:1.7">وصف تجريبي للإعلان. هنا يكتب المعلن تفاصيل العقار والمميزات والموقع.</p>'
+ +'<div id="dmap"></div>'
+ +'<div class="acts"><button class="btn contact" id="ct" type="button">📞 اتصال</button><button class="btn wa" id="wa" type="button">واتساب</button><button class="btn" id="sh" type="button">مشاركة</button><button class="btn" id="rq" type="button" style="grid-column:1/-1;background:#0f766e;color:#fff;border-color:#0f766e">📅 طلب معاينة</button><button class="btn" id="fv" type="button">'+(isFav(l.id)?'♥ في المفضلة':'♡ حفظ')+'</button></div><p id="am" class="msg"></p>'
+ +'<p class="note">رقم المعلن وبيانات الإعلان تجريبية. رقم ترخيص الإعلان (REGA) سيظهر هنا في النسخة الحقيقية.</p>';
+ var am=document.getElementById('am');document.getElementById('ct').onclick=function(){am.textContent='رقم المعلن (تجريبي): '+l.phone};document.getElementById('wa').onclick=function(){am.textContent='واتساب المعلن (تجريبي): '+l.phone};
+ document.getElementById('rq').onclick=function(){var r=[];try{r=JSON.parse(localStorage.getItem('reqs')||'[]')}catch(e){}if(r.some(function(x){return x.id===l.id})){am.textContent='طلب المعاينة مرسل بالفعل. تابعه من "طلباتي".';return}r.push({id:l.id,at:Date.now()});try{localStorage.setItem('reqs',JSON.stringify(r))}catch(e){}am.textContent='تم إرسال طلب المعاينة (تجريبي) إلى '+(l.id%2?'المؤجر':'المعلن')+'. تابعه من "طلباتي" في قسم المستأجر.'};
+ document.getElementById('sh').onclick=function(){var u=location.href;if(navigator.share){navigator.share({title:l.title,url:u}).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){am.textContent='تم نسخ رابط الإعلان'},function(){am.textContent=u})}else am.textContent=u};
+ document.getElementById('fv').onclick=function(){toggleFav(l.id);this.textContent=isFav(l.id)?'♥ في المفضلة':'♡ حفظ'};
+ if(dmap){dmap.remove()}dmap=L.map('dmap',{scrollWheelZoom:false}).setView([l.lat,l.lon],14);
+ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(dmap);
+ L.marker([l.lat,l.lon],{icon:L.divIcon({className:'pinw',html:'<div class="pin '+l.purpose+'">'+priceShort(l)+'</div>',iconAnchor:[40,28]})}).addTo(dmap)}
+window.rerender=function(){render(true)};window.APP={L:L_,dist:dist,priceFull:priceFull,svg:svg,state:state};
+window.addEventListener('hashchange',route);
+render(true);route();
+})();
+
+</script>
+<script>
+(function(){
+var A=window.APP,L_=A.L,nf=new Intl.NumberFormat('en-US');
+var CITY={'الرياض':[24.71,46.68],'جدة':[21.54,39.17],'الدمام':[26.43,50.10],'الخبر':[26.28,50.20],'مكة المكرمة':[21.42,39.83],'المدينة المنورة':[24.47,39.61],'بريدة':[26.33,43.97],'أبها':[18.22,42.51],'تبوك':[28.38,36.57]};
+function get(k,d){try{return JSON.parse(localStorage.getItem(k)||'null')||d}catch(e){return d}}
+function set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+// posted ads
+var posted=get('posted',[]);posted.forEach(function(p){if(!L_.some(function(x){return x.id===p.id}))L_.push(p)});if(posted.length)window.rerender();
+var OWN=[1,4,8,14,15];   // demo: properties owned by the demo landlord
+var ADV=[2,3,5,7,9,11,13,16]; // demo: ads posted by the demo advertiser
+var ovr=get('ovr',{});L_.forEach(function(l){var o=ovr[l.id];if(o){if(o.monthly!==undefined)l.monthly=o.monthly;if(o.rented)l.rented=true}});
+var INQ=get('inq',[{id:101,ad:1,name:'عبدالله م.',t:'قبل ساعتين',s:'wait'},{id:102,ad:14,name:'سارة ع.',t:'أمس',s:'wait'},{id:103,ad:8,name:'فهد ق.',t:'قبل 3 أيام',s:'ok'}]);
+function byId(id){return L_.filter(function(x){return x.id==id})[0]}
+function pf(l){return nf.format(l.price)+' ر.س'+(l.purpose==='rent'?' / سنة':'')}
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var el=document.getElementById('role');
+function tenant(){ // "طلباتي" section for tenant, shown from tenant home link
+ var r=get('reqs',[]);var fav=get('favs',[]);
+ return '<a class="sm pri" href="#/signup/tenant" style="display:inline-block;text-decoration:none;line-height:38px;margin:6px 0">📝 بيانات المستأجر (تسجيل)</a>'+'<h2>طلباتي (مستأجر)</h2><p class="intro">هنا تتابع طلبات المعاينة اللي أرسلتها، وإعلاناتك المحفوظة.</p>'
+ +'<div class="panel"><h3>طلبات المعاينة</h3>'+(r.length?r.map(function(x){var l=byId(x.id);if(!l)return'';return'<div class="row"><div class="grow"><strong>'+esc(l.title)+'</strong>'+l.city+' · '+l.district+' · '+pf(l)+'</div><span class="st wait">بانتظار الرد</span><a class="sm" href="#/ad/'+l.id+'" style="text-decoration:none;color:#222;line-height:38px">فتح</a></div>'}).join(''):'<p class="intro">لم ترسل أي طلب بعد. افتح أي إعلان واضغط "طلب معاينة".</p>')+'</div>'
+ +'<div class="panel"><h3>المحفوظة ('+fav.length+')</h3>'+(fav.length?fav.map(function(id){var l=byId(id);return l?'<div class="row"><div class="grow"><strong>'+esc(l.title)+'</strong>'+l.city+' · '+pf(l)+'</div><a class="sm" href="#/ad/'+l.id+'" style="text-decoration:none;color:#222;line-height:38px">فتح</a></div>':''}).join(''):'<p class="intro">لا توجد إعلانات محفوظة. اضغط ♡ على أي إعلان.</p>')+'</div>'
+ +'<a class="sm pri" href="#/" style="display:inline-block;text-decoration:none;line-height:38px">← ابحث عن عقار على الخريطة</a>';
+}
+function adRow(l,extra){return '<div class="row"><div class="grow"><strong>'+esc(l.title)+'</strong>'+l.city+' · '+l.district+' · '+pf(l)+(l.purpose==='rent'&&l.monthly!==null?' · شهري: '+(l.monthly?'مقبول':'غير مقبول'):'')+'</div>'+extra+'</div>'}
+function landlord(){
+ var mine=OWN.map(byId).filter(Boolean);var rented=mine.filter(function(l){return l.rented}).length;
+ var h='<a class="sm pri" href="#/signup/landlord" style="display:inline-block;text-decoration:none;line-height:38px;margin:6px 0">📝 بيانات المؤجر (تسجيل)</a>'+'<h2>لوحة المؤجر (المالك)</h2><p class="intro">المؤجر هو مالك العقار. يدير عقاراته وطلبات المعاينة ويقرر قبول الدفع الشهري. (بيانات تجريبية)</p>'
+ +'<div class="stats"><div><b>'+mine.length+'</b>عقاراتي</div><div><b>'+(mine.length-rented)+'</b>معروضة</div><div><b>'+rented+'</b>مؤجرة</div><div><b>'+INQ.filter(function(q){return q.s==='wait'}).length+'</b>طلبات جديدة</div></div>'
+ +'<div class="panel"><h3>عقاراتي</h3>'+mine.map(function(l){return adRow(l,(l.purpose==='rent'?'<button class="sm" data-a="mo" data-id="'+l.id+'">الدفع الشهري: '+(l.monthly?'مقبول ✓':'غير مقبول ✗')+'</button>':'')+(l.rented?'<span class="st ok">مؤجر</span>':'<button class="sm" data-a="rent" data-id="'+l.id+'">تم التأجير</button>')+'<a class="sm" href="#/ad/'+l.id+'" style="text-decoration:none;color:#222;line-height:38px">عرض</a>')}).join('')+'<a class="sm pri" href="#/post" style="display:inline-block;margin-top:10px;text-decoration:none;line-height:38px">+ إضافة عقار</a></div>'
+ +'<div class="panel"><h3>طلبات المعاينة الواردة</h3>'+INQ.map(function(q){var l=byId(q.ad);return '<div class="row"><div class="grow"><strong>'+q.name+' · '+q.t+'</strong>'+(l?esc(l.title):'')+'</div>'+(q.s==='wait'?'<button class="sm pri" data-a="ok" data-id="'+q.id+'">قبول</button><button class="sm bad" data-a="no" data-id="'+q.id+'">رفض</button>':'<span class="st '+(q.s==='ok'?'ok':'no')+'">'+(q.s==='ok'?'تم القبول':'مرفوض')+'</span>')+'</div>'}).join('')+'</div>'
+ +'<div class="panel"><h3>تفويض معلن</h3><p class="intro">يمكن للمالك أن يفوض معلنًا مرخصًا لنشر عقاره والتواصل مع المستأجرين نيابة عنه. (قيد التصميم)</p></div>';
+ return h}
+function advertiser(){
+ var mine=ADV.map(byId).filter(Boolean).concat(posted);
+ return '<a class="sm pri" href="#/signup/advertiser" style="display:inline-block;text-decoration:none;line-height:38px;margin:6px 0">📝 بيانات المعلن (تسجيل)</a>'+'<h2>لوحة المعلن</h2><p class="intro">المعلن هو وسيط أو مكتب عقاري يعلن عن عقارات (لمالكين أو لنفسه) ويستقبل الاستفسارات. (بيانات تجريبية)</p>'
+ +'<div class="panel"><h3>ترخيص الإعلان</h3><div class="row" style="border:0"><div class="grow"><strong>رقم ترخيص إعلان (REGA): XXXXXXXXXX</strong>رقم تجريبي. في النسخة الحقيقية يجب إدخال ترخيص الهيئة العامة للعقار ويظهر على كل إعلان.</div><span class="st wait">تجريبي</span></div></div>'
+ +'<div class="stats"><div><b>'+mine.length+'</b>إعلاناتي</div><div><b>1,284</b>مشاهدات (30 يوم)</div><div><b>96</b>اتصالات</div><div><b>58</b>واتساب</div></div>'
+ +'<div class="panel"><h3>إعلاناتي</h3>'+mine.map(function(l){return adRow(l,(l.pending?'<span class="st wait">قيد المراجعة</span>':'<span class="st ok">منشور</span>')+'<a class="sm" href="#/ad/'+l.id+'" style="text-decoration:none;color:#222;line-height:38px">عرض</a>')}).join('')+'<a class="sm pri" href="#/post" style="display:inline-block;margin-top:10px;text-decoration:none;line-height:38px">+ إعلان جديد</a></div>'}
+function form(){
+ return '<h2>إعلان جديد</h2><p class="intro">نموذج تجريبي. الإعلان ينحفظ على جهازك فقط ويظهر على الخريطة بحالة "قيد المراجعة".</p><div class="panel form">'
+ +'<div class="two"><label>الغرض<select id="f_p"><option value="rent">إيجار</option><option value="sale">بيع</option></select></label><label>النوع<select id="f_k"><option>شقة</option><option>فيلا</option><option>أرض</option><option>محل</option></select></label></div>'
+ +'<div class="two"><label>المدينة<select id="f_c">'+Object.keys(CITY).map(function(c){return'<option>'+c+'</option>'}).join('')+'</select></label><label>الحي<input id="f_d" placeholder="مثال: حي الياسمين"></label></div>'
+ +'<div class="two"><label>السعر (ر.س، للإيجار سنوي)<input id="f_pr" type="number" inputmode="numeric"></label><label>المساحة (م²)<input id="f_a" type="number" inputmode="numeric"></label></div>'
+ +'<div class="two"><label>غرف<input id="f_b" type="number" inputmode="numeric" value="0"></label><label>الدفع الشهري<select id="f_m"><option value="1">مقبول</option><option value="0">غير مقبول</option></select></label></div>'
+ +'<label>عنوان الإعلان<input id="f_t"></label><label>الوصف<textarea id="f_x" rows="3"></textarea></label>'
+ +'<label>رقم ترخيص الإعلان (REGA) <span style="color:#888">(يظهر على الإعلان)</span><input id="f_l" placeholder="تجريبي"></label>'
+ +'<label>صفة صاحب الإعلان<select id="f_r"><option>مالك</option><option>معلن عن مالك (بتفويض)</option></select></label>'
+ +'<p class="intro">الصور: في النسخة الحقيقية ترفع حتى 8 صور. هنا تظهر صور تجريبية.</p><p id="f_msg" class="msg"></p>'
+ +'<button class="sm pri" id="f_go" type="button" style="min-height:44px">نشر الإعلان (تجريبي)</button></div>'}
+
+var FIELDS={
+tenant:{title:'تسجيل مستأجر',intro:'بيانات المستأجر المطلوبة عادة لتوثيق عقد إيجار (إيجار).',f:[
+ ['name','الاسم الكامل (كما في الهوية)','text'],['nid','رقم الهوية الوطنية / الإقامة (10 أرقام)','id'],['dob','تاريخ الميلاد','date'],['mob','رقم الجوال المسجل في أبشر (05xxxxxxxx)','mob'],['nat','الجنسية','text'],
+ ['type','نوع الإيجار','sel:سكني (فرد)|تجاري (منشأة)'],['cr','السجل التجاري (للإيجار التجاري فقط)','opt'],['mgr','هوية المفوض بالتوقيع (للتجاري فقط)','opt']]},
+landlord:{title:'تسجيل مؤجر (مالك)',intro:'بيانات المالك المطلوبة عادة لتسجيل عقد إيجار وإثبات الملكية.',f:[
+ ['name','الاسم الكامل (كما في الهوية)','text'],['nid','رقم الهوية الوطنية / الإقامة (10 أرقام)','id'],['dob','تاريخ الميلاد','date'],['mob','رقم الجوال المسجل في أبشر (05xxxxxxxx)','mob'],
+ ['own','صفة المسجل','sel:مالك|وكيل بوكالة شرعية|ورثة'],['poa','رقم الوكالة (للوكيل فقط)','opt'],
+ ['deed','رقم صك الملكية (الصك الإلكتروني)','num'],['addr','العنوان الوطني المختصر (4 حروف + 4 أرقام)','addr'],['iban','رقم الآيبان (SA + 22 رقمًا)','iban'],['elec','رقم عداد الكهرباء (للسكني)','opt']]},
+advertiser:{title:'تسجيل معلن',intro:'بيانات المعلن المطلوبة عادة لنشر إعلان عقاري مرخص من الهيئة العامة للعقار.',f:[
+ ['cap','صفة المعلن','sel:وسيط عقاري مرخص (فال)|مكتب / منشأة وساطة|مالك يعلن عن عقاره'],['name','اسم المعلن / المنشأة','text'],['nid','رقم الهوية الوطنية / الإقامة (10 أرقام)','id'],['mob','رقم الجوال (يطابق طلب الترخيص)','mob'],
+ ['fal','رقم رخصة الوساطة (فال)','num'],['cr','السجل التجاري (للمنشآت)','opt'],['bc','رقم عقد الوساطة (نطاق التسويق)','num'],['deed','رقم صك العقار المعلن عنه','num'],['adl','رقم ترخيص الإعلان (لكل إعلان)','num'],['exp','تاريخ انتهاء ترخيص الإعلان','date']]}
+};
+var CHK={id:[/^[12]\d{9}$/,'رقم الهوية 10 أرقام يبدأ بـ 1 أو 2'],mob:[/^05\d{8}$/,'الجوال بصيغة 05xxxxxxxx'],iban:[/^SA\d{22}$/i,'الآيبان SA ثم 22 رقمًا'],addr:[/^[A-Za-z]{4}\d{4}$/,'مثال: RRRD2929'],num:[/^\d{4,}$/,'أرقام فقط']};
+function signup(role){var d=FIELDS[role];
+ return '<h2>'+d.title+'</h2><p class="intro">'+d.intro+'</p><div class="panel form">'+d.f.map(function(x){var k=x[0],t=x[1],ty=x[2],inp;
+  if(ty.indexOf('sel:')===0)inp='<select id="s_'+k+'">'+ty.slice(4).split('|').map(function(o){return'<option>'+o+'</option>'}).join('')+'</select>';
+  else{var EX={id:'1000000000',mob:'0500000000',iban:'SA0000000000000000000000',addr:'ABCD1234',num:'0000000',date:'1990-01-01',text:'اسم تجريبي',opt:'—'};var ex=EX[ty]||'—';inp='<input id="s_'+k+'" '+(ty==='date'?'type="date"':'type="text"')+' value="'+ex+'" readonly disabled class="demoin" autocomplete="off">'}
+  return '<label>'+t+(ty==='opt'?' <span style="color:#888">(اختياري)</span>':'')+inp+'</label>'}).join('')
+ +'<p class="msg" id="s_msg"></p><button type="button" class="sm pri" id="s_go" style="min-height:44px">تسجيل (تجريبي)</button>'
+ +'<p class="intro" style="margin:0">⚠️ نموذج توضيحي: الحقول تعرض قيمًا تجريبية ولا يمكن إدخال بيانات حقيقية (الهوية، تاريخ الميلاد، الآيبان وغيرها). لا يتم حفظ أو إرسال أي بيانات. الحقول مقترحة من مراجعة عامة لمتطلبات الهيئة العامة للعقار وإيجار، ولم يتم التحقق منها قانونيًا.</p></div>'}
+function render(){
+ var h=location.hash,view;
+ if(h.indexOf('#/landlord')===0)view='landlord';else if(h.indexOf('#/advertiser')===0)view='advertiser';else if(h.indexOf('#/post')===0)view='post';else if(h.indexOf('#/requests')===0)view='requests';else if(h.indexOf('#/signup/')===0)view='signup';else view='';
+ var sr=(h.match(/^#\/signup\/(\w+)/)||[])[1];if(view==='signup'&&!FIELDS[sr]){location.hash='#/';return}var tab=view==='landlord'||sr==='landlord'?'landlord':view==='advertiser'||sr==='advertiser'?'advertiser':'tenant';
+ [].forEach.call(document.querySelectorAll('#roles a'),function(a){a.classList.toggle('on',a.dataset.r===tab)});
+ if(!view){el.hidden=true;return}
+ document.getElementById('home').hidden=true;document.getElementById('detail').hidden=true;el.hidden=false;window.scrollTo(0,0);
+ el.innerHTML=(view==='landlord'?landlord():view==='advertiser'?advertiser():view==='requests'?tenant():view==='signup'?signup(sr):form());
+ var sg=document.getElementById('s_go');if(sg)sg.onclick=function(){var bad=[];FIELDS[sr].f.forEach(function(x){var v=document.getElementById('s_'+x[0]).value.trim();if(x[2]==='opt')return;if(!v){bad.push(x[1].split(' (')[0]+': مطلوب');return}var c=CHK[x[2]];if(c&&!c[0].test(v))bad.push(x[1].split(' (')[0]+': '+c[1])});var m=document.getElementById('s_msg');m.textContent=bad.length?bad[0]+(bad.length>1?' (+'+(bad.length-1)+' أخرى)':''):'هذا عرض توضيحي بقيم تجريبية. لم يتم حفظ أي شيء.'};
+ var go=document.getElementById('f_go');if(go)go.onclick=function(){
+  var g=function(i){return document.getElementById(i).value},m=document.getElementById('f_msg');
+  if(!g('f_pr')||!g('f_a')||!g('f_t')){m.textContent='عبّي العنوان والسعر والمساحة.';return}
+  var c=CITY[g('f_c')],id=1000+posted.length+1;
+  var l={id:id,purpose:g('f_p'),kind:g('f_k'),city:g('f_c'),district:g('f_d')||'—',price:+g('f_pr'),area:+g('f_a'),beds:+g('f_b')||0,baths:+g('f_b')?1:0,lat:c[0]+(Math.random()-.5)*.06,lon:c[1]+(Math.random()-.5)*.06,title:g('f_t'),phone:'05X XXX 0'+id,monthly:g('f_p')==='rent'?g('f_m')==='1':null,furnished:null,floor:null,age:null,ams:[],date:id,pending:true};
+  posted.push(l);set('posted',posted);L_.push(l);window.rerender();location.hash='#/advertiser'};
+ [].forEach.call(el.querySelectorAll('[data-a]'),function(b){b.onclick=function(){var a=b.dataset.a,id=+b.dataset.id;
+  if(a==='mo'){var l=byId(id);l.monthly=!l.monthly;ovr[id]=ovr[id]||{};ovr[id].monthly=l.monthly}
+  else if(a==='rent'){var l2=byId(id);l2.rented=true;ovr[id]=ovr[id]||{};ovr[id].rented=true}
+  else{INQ.forEach(function(q){if(q.id===id)q.s=a});set('inq',INQ)}
+  set('ovr',ovr);render()}});
+}
+// tenant extra link on home: add "طلباتي"
+var f=document.querySelector('.filters');if(f){var a=document.createElement('a');a.href='#/requests';a.className='sm';a.style.cssText='display:inline-block;margin-top:8px;text-decoration:none;color:#222;line-height:38px';a.textContent='طلباتي والمحفوظات';f.appendChild(a)}
+window.addEventListener('hashchange',render);render();
+})();
+
+</script>
+<script>
+(function(){
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
+var box=document.getElementById('install'),txt=document.getElementById('installTxt'),btn=document.getElementById('installBtn'),dp=null;
+var ua=navigator.userAgent,ios=/iphone|ipad|ipod/i.test(ua),standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+if(standalone)return;
+box.hidden=false;
+if(ios){txt.textContent='في آيفون: افتح الموقع من Safari، اضغط زر المشاركة، ثم "إضافة إلى الشاشة الرئيسية".'}
+else{txt.textContent='في أندرويد: من قائمة Chrome ⋮ اختر "تثبيت التطبيق" أو "إضافة إلى الشاشة الرئيسية".'}
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;btn.hidden=false;txt.textContent='اضغط الزر لتثبيت التطبيق على جهازك.'});
+btn.onclick=function(){if(!dp)return;dp.prompt();dp.userChoice.finally(function(){dp=null;btn.hidden=true})};
+window.addEventListener('appinstalled',function(){box.hidden=true});
+})();
+
+</script>
+</body>
+</html>
